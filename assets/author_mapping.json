@@ -3588,10 +3588,6 @@
     ]
   },
   {
-    "path": "js/RaidenColleiKeqingPlayer",
-    "authorLinks": []
-  },
-  {
     "path": "js/RoleExperienceCalculation",
     "authorLinks": []
   },
@@ -3712,6 +3708,10 @@
       "https://github.com/5117600049",
       "https://github.com/Patrick-Ze"
     ]
+  },
+  {
+    "path": "js/七圣召唤全自动打牌（实时计算临场变招）",
+    "authorLinks": []
   },
   {
     "path": "js/七圣召唤角色邀约全自动",
