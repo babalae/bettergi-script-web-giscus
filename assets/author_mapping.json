@@ -3359,6 +3359,13 @@
     ]
   },
   {
+    "path": "js/BackpackScanner",
+    "authorLinks": [
+      "https://github.com/AYAPNZ",
+      "https://github.com/wakingfrombigdream"
+    ]
+  },
+  {
     "path": "js/CD-Aware-AutoGather",
     "authorLinks": [
       "https://github.com/Patrick-Ze"
@@ -3855,13 +3862,6 @@
     ]
   },
   {
-    "path": "js/背包扫描",
-    "authorLinks": [
-      "https://github.com/AYAPNZ",
-      "https://github.com/wakingfrombigdream"
-    ]
-  },
-  {
     "path": "js/背包材料统计",
     "authorLinks": [
       "https://github.com/JJMdzh"
@@ -4003,6 +4003,8 @@
       "https://github.com/wooly99",
       "https://github.com/QPass",
       "https://github.com/QIAN-SHU-QAQ",
+      "https://github.com/AYAPNZ",
+      "https://github.com/wakingfrombigdream",
       "https://github.com/Patrick-Ze",
       "https://github.com/Zongyeeeee",
       "https://github.com/MeisterJ",
@@ -4024,8 +4026,6 @@
       "https://github.com/Rosefinch-zzz",
       "https://github.com/miludelongwang",
       "https://gitee.com/wangjian0327",
-      "https://github.com/AYAPNZ",
-      "https://github.com/wakingfrombigdream",
       "https://github.com/jidingcai",
       "https://github.com/xiaozhang12312"
     ]
