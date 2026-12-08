@@ -277,6 +277,10 @@
     "authorLinks": []
   },
   {
+    "path": "pathing/地方特产/璃月/清水玉/清水玉@烤鱼",
+    "authorLinks": []
+  },
+  {
     "path": "pathing/地方特产/璃月/清水玉/清水玉@起个名字好难的喵/A组鼋背",
     "authorLinks": [
       "https://github.com/MisakaAldrich"
@@ -806,6 +810,10 @@
     ]
   },
   {
+    "path": "pathing/地方特产/蒙德/钩钩果/无草神@烤鱼",
+    "authorLinks": []
+  },
+  {
     "path": "pathing/地方特产/蒙德/钩钩果/有草神@不瘦五十斤不改名",
     "authorLinks": [
       "https://github.com/PanZic"
@@ -1106,7 +1114,8 @@
     "path": "pathing/敌人与魔物/冬国仕女",
     "authorLinks": [
       "https://github.com/vulgar-rustic",
-      "https://github.com/zhy0070"
+      "https://github.com/zhy0070",
+      "https://github.com/cheese-bagel"
     ]
   },
   {
@@ -1242,6 +1251,10 @@
     "authorLinks": [
       "https://github.com/evildoer12138"
     ]
+  },
+  {
+    "path": "pathing/敌人与魔物/愚人众风役人/地方传奇@烤鱼",
+    "authorLinks": []
   },
   {
     "path": "pathing/敌人与魔物/愚人众风役人/愚人众风役人@下流山汉",
@@ -1588,6 +1601,7 @@
       "https://github.com/ddaodan",
       "https://github.com/zhy0070",
       "https://github.com/jiegedabaobei",
+      "https://github.com/cheese-bagel",
       "https://github.com/evildoer12138",
       "https://github.com/Traveler07",
       "https://github.com/jidingcai",
@@ -1597,7 +1611,6 @@
       "https://github.com/C-01-11011",
       "https://github.com/FuYeqi",
       "https://github.com/Kirito520Asuna",
-      "https://github.com/cheese-bagel",
       "https://github.com/Hijiwos",
       "https://github.com/batvbs",
       "https://github.com/baixi232310",
@@ -1807,54 +1820,56 @@
     ]
   },
   {
-    "path": "pathing/矿物/魔晶矿/挪德卡莱",
+    "path": "pathing/矿物/魔晶块/A-蒙德",
     "authorLinks": [
       "https://github.com/zhy0070"
     ]
   },
   {
-    "path": "pathing/矿物/魔晶矿/枫丹",
-    "authorLinks": [
-      "https://github.com/zhy0070"
-    ]
-  },
-  {
-    "path": "pathing/矿物/魔晶矿/璃月",
-    "authorLinks": [
-      "https://github.com/zhy0070"
-    ]
-  },
-  {
-    "path": "pathing/矿物/魔晶矿/稻妻",
+    "path": "pathing/矿物/魔晶块/B-璃月",
     "authorLinks": [
       "https://github.com/zhy0070",
       "https://github.com/this-Fish"
     ]
   },
   {
-    "path": "pathing/矿物/魔晶矿/纳塔",
+    "path": "pathing/矿物/魔晶块/C-稻妻",
+    "authorLinks": [
+      "https://github.com/zhy0070",
+      "https://github.com/this-Fish"
+    ]
+  },
+  {
+    "path": "pathing/矿物/魔晶块/D-须弥",
+    "authorLinks": [
+      "https://github.com/zhy0070",
+      "https://github.com/this-Fish"
+    ]
+  },
+  {
+    "path": "pathing/矿物/魔晶块/E-枫丹",
     "authorLinks": [
       "https://github.com/zhy0070"
     ]
   },
   {
-    "path": "pathing/矿物/魔晶矿/至冬",
+    "path": "pathing/矿物/魔晶块/F-纳塔",
+    "authorLinks": [
+      "https://github.com/zhy0070"
+    ]
+  },
+  {
+    "path": "pathing/矿物/魔晶块/G-挪德卡莱",
+    "authorLinks": [
+      "https://github.com/zhy0070"
+    ]
+  },
+  {
+    "path": "pathing/矿物/魔晶块/H-至冬",
     "authorLinks": []
   },
   {
-    "path": "pathing/矿物/魔晶矿/蒙德",
-    "authorLinks": [
-      "https://github.com/zhy0070"
-    ]
-  },
-  {
-    "path": "pathing/矿物/魔晶矿/须弥",
-    "authorLinks": [
-      "https://github.com/zhy0070"
-    ]
-  },
-  {
-    "path": "pathing/矿物/魔晶矿",
+    "path": "pathing/矿物/魔晶块",
     "authorLinks": [
       "https://github.com/zhy0070",
       "https://github.com/this-Fish"
@@ -2073,6 +2088,10 @@
     "authorLinks": [
       "https://github.com/Strix-nivicolum"
     ]
+  },
+  {
+    "path": "pathing/食材与炼金/兽肉/兽肉-盾万叶@烤鱼",
+    "authorLinks": []
   },
   {
     "path": "pathing/食材与炼金/兽肉/兽肉@起个名字好难的喵&蜜柑魚",
