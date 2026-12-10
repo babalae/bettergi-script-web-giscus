@@ -1276,8 +1276,21 @@
     ]
   },
   {
+    "path": "pathing/敌人与魔物/无智的凝冰体/无智的凝冰体@Annijang",
+    "authorLinks": [
+      "https://github.com/Annijang"
+    ]
+  },
+  {
+    "path": "pathing/敌人与魔物/无智的凝冰体/无智的凝冰体@汐",
+    "authorLinks": [
+      "https://github.com/jiegedabaobei"
+    ]
+  },
+  {
     "path": "pathing/敌人与魔物/无智的凝冰体",
     "authorLinks": [
+      "https://github.com/Annijang",
       "https://github.com/jiegedabaobei"
     ]
   },
