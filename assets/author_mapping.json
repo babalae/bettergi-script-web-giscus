@@ -1107,6 +1107,12 @@
     ]
   },
   {
+    "path": "pathing/敌人与魔物/兽怪暴徒/兽怪暴徒@烤鱼",
+    "authorLinks": [
+      "https://github.com/Annijang"
+    ]
+  },
+  {
     "path": "pathing/敌人与魔物/兽怪暴徒",
     "authorLinks": [
       "https://github.com/Annijang",
@@ -1289,6 +1295,10 @@
     "authorLinks": [
       "https://github.com/jiegedabaobei"
     ]
+  },
+  {
+    "path": "pathing/敌人与魔物/无智的凝冰体/无智的凝冰体@烤鱼",
+    "authorLinks": []
   },
   {
     "path": "pathing/敌人与魔物/无智的凝冰体",
