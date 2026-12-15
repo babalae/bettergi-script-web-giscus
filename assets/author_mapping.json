@@ -3072,6 +3072,10 @@
     ]
   },
   {
+    "path": "js/7.2一条龙攻略助手",
+    "authorLinks": []
+  },
+  {
     "path": "js/AAA-Artifacts-Bulk-Supply",
     "authorLinks": [
       "https://github.com/Bedrockx",
@@ -3313,7 +3317,8 @@
     "path": "js/AutoMonday",
     "authorLinks": [
       "https://github.com/jiangziyanowo",
-      "https://github.com/itslyh"
+      "https://github.com/itslyh",
+      "https://github.com/skyflag2022"
     ]
   },
   {
